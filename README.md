@@ -1,4 +1,4 @@
-# Sign Language Detection with LSTM and Mediapipe
+# Silent Speak System
 
 A real-time sign language detection system that uses Mediapipe Holistic for pose, hand, and face landmark detection, combined with a TensorFlow LSTM model for sequence prediction.
 
