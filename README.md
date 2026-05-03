@@ -2,21 +2,21 @@
 
 A real-time sign language detection system that uses Mediapipe Holistic for pose, hand, and face landmark detection, combined with a TensorFlow LSTM model for sequence prediction.
 
-## 🚀 Features
+##  Features
 
 - **Real-time Processing**: Webcam-based sign language detection
 - **Multi-modal Input**: Utilizes pose, face, and hand landmarks
 - **Easy Training**: Simple dataset collection and model training
 - **Flexible Deployment**: Works with both live webcam and pre-recorded videos
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 - **Mediapipe Holistic** - For pose, hands, and face landmark detection
 - **TensorFlow LSTM** - For sequence modeling and prediction
 - **OpenCV** - For video capture and processing
 - **uv** - For fast Python environment and dependency management
 
-## 📦 Installation
+##  Installation
 
 ### 1. Install uv
 
@@ -50,7 +50,7 @@ source .venv/bin/activate
 uv pip install -r requirements.txt
 ```
 
-## 🏃‍♂️ Quick Start
+##  Quick Start
 
 ```bash
 uv run main.py
@@ -58,7 +58,7 @@ uv run main.py
 python main.py
 ```
 
-## 📊 Technical Details
+##  Technical Details
 
 ### Feature Vector Composition (1662 dimensions)
 
@@ -88,7 +88,7 @@ Dense(#classes) # Output layer
 - **Total Frames per Sign**: 900 (30 sequences × 30 frames)
 - **Training Epochs**: 100 (adjustable)
 
-## 📂 Directory Structure
+## Directory Structure
 
 ```
 MP_Data/
@@ -103,7 +103,7 @@ MP_Data/
         ...
 ```
 
-## 🎯 Modes of Operation
+##  Modes of Operation
 
 ### 1. Dataset Collection
 - Captures and saves Mediapipe landmarks as `.npy` files
@@ -123,7 +123,7 @@ MP_Data/
 - Processes pre-recorded videos
 - Same detection capabilities as live mode
 
-## 💡 Tips for Best Results
+##  Tips for Best Results
 
 ### Recording
 - Ensure hands are fully visible in frame
@@ -141,7 +141,7 @@ MP_Data/
 - For better accuracy, increase sequences per sign
 - Use a CUDA-enabled GPU for faster training
 
-## 📝 Notes
+##  Notes
 
 - The visualization uses fixed dimensions (bar height: 25px, spacing: 35px, max width: 300px)
 - Model performance depends heavily on training data quality and quantity
